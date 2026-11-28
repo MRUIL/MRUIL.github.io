@@ -9,8 +9,8 @@
   "lon": -0.1278
  },
  "totals": {
-  "users": 240,
-  "views": 321,
+  "users": 241,
+  "views": 322,
   "cities": 53,
   "countries": 14
  },
@@ -79,6 +79,15 @@
    "views": 7
   },
   {
+   "city": "Glenview",
+   "country": "United States",
+   "cc": "US",
+   "lat": 42.07,
+   "lon": -87.788,
+   "users": 5,
+   "views": 5
+  },
+  {
    "city": "Richmond",
    "country": "United States",
    "cc": "US",
@@ -95,15 +104,6 @@
    "lon": 114.068,
    "users": 4,
    "views": 5
-  },
-  {
-   "city": "Glenview",
-   "country": "United States",
-   "cc": "US",
-   "lat": 42.07,
-   "lon": -87.788,
-   "users": 4,
-   "views": 4
   },
   {
    "city": "Guangzhou",
@@ -530,8 +530,8 @@
   {
    "cc": "US",
    "country": "United States",
-   "users": 53,
-   "views": 64
+   "users": 54,
+   "views": 65
   },
   {
    "cc": "GB",
