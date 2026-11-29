@@ -9,10 +9,10 @@
   "lon": -0.1278
  },
  "totals": {
-  "users": 241,
-  "views": 322,
-  "cities": 53,
-  "countries": 14
+  "users": 243,
+  "views": 324,
+  "cities": 54,
+  "countries": 15
  },
  "points": [
   {
@@ -43,20 +43,20 @@
    "views": 14
   },
   {
-   "city": "",
-   "country": "United States",
-   "cc": "US",
-   "lat": 38.895,
-   "lon": -77.036,
-   "users": 7,
-   "views": 7
-  },
-  {
    "city": "Shanghai",
    "country": "China",
    "cc": "CN",
    "lat": 31.222,
    "lon": 121.458,
+   "users": 8,
+   "views": 8
+  },
+  {
+   "city": "",
+   "country": "United States",
+   "cc": "US",
+   "lat": 38.895,
+   "lon": -77.036,
    "users": 7,
    "views": 7
   },
@@ -358,6 +358,15 @@
    "views": 1
   },
   {
+   "city": "Malaga",
+   "country": "Spain",
+   "cc": "ES",
+   "lat": 36.72,
+   "lon": -4.42,
+   "users": 1,
+   "views": 1
+  },
+  {
    "city": "Molesey",
    "country": "United Kingdom",
    "cc": "GB",
@@ -542,8 +551,8 @@
   {
    "cc": "CN",
    "country": "China",
-   "users": 23,
-   "views": 26
+   "users": 24,
+   "views": 27
   },
   {
    "cc": "DE",
@@ -596,6 +605,12 @@
   {
    "cc": "BD",
    "country": "Bangladesh",
+   "users": 1,
+   "views": 1
+  },
+  {
+   "cc": "ES",
+   "country": "Spain",
    "users": 1,
    "views": 1
   },
