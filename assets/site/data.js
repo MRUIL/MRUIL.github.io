@@ -18,6 +18,14 @@ window.PUBS = [
     tags: ["other"]
   },
   {
+    year: 2026, venue: "arXiv", cls: "arxiv",
+    title: "Streaming artificial intelligence for cross-centre analysis of robotic prostatectomy workflows",
+    authors: "Yang Liu, Xianglong Shi, Alexandre Calado, Samy Cheik Youssef, Qiancheng Zhao, Armando Stabile, Sirui Zhao, Enhong Chen, Cheng Shen, Xuesong Li, Hui Jiang, Giorgio Gandaglia, Alberto Briganti, Francesco Montorsi, Benjamin Challacombe, Jonathan Noel, Christian Brown, Paul Cathcart, Prokar Dasgupta, Alejandro Granados, Nicholas Raison, Sebastien Ourselin",
+    img: "assets/img/work/arXiv2026_CrossCentreSKiT.jpg",
+    links: { arXiv: "https://arxiv.org/abs/2611.38192" },
+    tags: ["surgical"]
+  },
+  {
     year: 2025, venue: "MICCAI", cls: "miccai",
     title: "Motion-Boundary-Driven Unsupervised Surgical Instrument Segmentation in Low-Quality Optical Flow",
     authors: "Yang Liu, Peiran Wu, Jiayu Huo, Gongyu Zhang, Zhen Yuan, Christos Bergeles, Rachel Sparks, Prokar Dasgupta, Alejandro Granados, Sebastien Ourselin",
