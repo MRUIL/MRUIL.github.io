@@ -1,7 +1,7 @@
 {
  "source": "Google Analytics 4 (city-level aggregates)",
  "since": "2026-09-19",
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "home": {
   "city": "London",
   "country": "United Kingdom",
@@ -9,9 +9,9 @@
   "lon": -0.1278
  },
  "totals": {
-  "users": 245,
-  "views": 327,
-  "cities": 54,
+  "users": 250,
+  "views": 335,
+  "cities": 57,
   "countries": 15
  },
  "points": [
@@ -31,7 +31,7 @@
    "lat": 51.509,
    "lon": -0.126,
    "users": 21,
-   "views": 58
+   "views": 59
   },
   {
    "city": "Council Bluffs",
@@ -39,8 +39,8 @@
    "cc": "US",
    "lat": 41.262,
    "lon": -95.861,
-   "users": 14,
-   "views": 14
+   "users": 15,
+   "views": 15
   },
   {
    "city": "Shanghai",
@@ -70,6 +70,15 @@
    "views": 6
   },
   {
+   "city": "Glenview",
+   "country": "United States",
+   "cc": "US",
+   "lat": 42.07,
+   "lon": -87.788,
+   "users": 6,
+   "views": 6
+  },
+  {
    "city": "Bath",
    "country": "United Kingdom",
    "cc": "GB",
@@ -79,22 +88,13 @@
    "views": 7
   },
   {
-   "city": "Glenview",
-   "country": "United States",
-   "cc": "US",
-   "lat": 42.07,
-   "lon": -87.788,
-   "users": 5,
-   "views": 5
-  },
-  {
    "city": "Richmond",
    "country": "United States",
    "cc": "US",
    "lat": 37.554,
    "lon": -77.46,
    "users": 4,
-   "views": 9
+   "views": 10
   },
   {
    "city": "Shenzhen",
@@ -238,7 +238,7 @@
    "lat": 33.749,
    "lon": -84.388,
    "users": 1,
-   "views": 3
+   "views": 4
   },
   {
    "city": "Brookhaven",
@@ -295,6 +295,15 @@
    "views": 1
   },
   {
+   "city": "Bonn",
+   "country": "Germany",
+   "cc": "DE",
+   "lat": 50.734,
+   "lon": 7.095,
+   "users": 1,
+   "views": 1
+  },
+  {
    "city": "Cambridge",
    "country": "United Kingdom",
    "cc": "GB",
@@ -313,11 +322,29 @@
    "views": 1
   },
   {
+   "city": "Dayton",
+   "country": "United States",
+   "cc": "US",
+   "lat": 39.759,
+   "lon": -84.192,
+   "users": 1,
+   "views": 1
+  },
+  {
    "city": "Franklin",
    "country": "United States",
    "cc": "US",
    "lat": 35.925,
    "lon": -86.869,
+   "users": 1,
+   "views": 1
+  },
+  {
+   "city": "Hachioji",
+   "country": "Japan",
+   "cc": "JP",
+   "lat": 35.656,
+   "lon": 139.324,
    "users": 1,
    "views": 1
   },
@@ -539,14 +566,14 @@
   {
    "cc": "US",
    "country": "United States",
-   "users": 54,
-   "views": 66
+   "users": 57,
+   "views": 71
   },
   {
    "cc": "GB",
    "country": "United Kingdom",
    "users": 31,
-   "views": 73
+   "views": 74
   },
   {
    "cc": "CN",
@@ -557,8 +584,14 @@
   {
    "cc": "DE",
    "country": "Germany",
-   "users": 3,
-   "views": 2
+   "users": 4,
+   "views": 3
+  },
+  {
+   "cc": "JP",
+   "country": "Japan",
+   "users": 4,
+   "views": 4
   },
   {
    "cc": "HK",
@@ -569,12 +602,6 @@
   {
    "cc": "IE",
    "country": "Ireland",
-   "users": 3,
-   "views": 3
-  },
-  {
-   "cc": "JP",
-   "country": "Japan",
    "users": 3,
    "views": 3
   },
