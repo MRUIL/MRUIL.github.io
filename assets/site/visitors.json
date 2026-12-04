@@ -1,7 +1,7 @@
 {
  "source": "Google Analytics 4 (city-level aggregates)",
  "since": "2026-09-19",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "home": {
   "city": "London",
   "country": "United Kingdom",
@@ -9,9 +9,9 @@
   "lon": -0.1278
  },
  "totals": {
-  "users": 250,
-  "views": 335,
-  "cities": 57,
+  "users": 260,
+  "views": 347,
+  "cities": 59,
   "countries": 15
  },
  "points": [
@@ -21,8 +21,8 @@
    "cc": "SG",
    "lat": 1.29,
    "lon": 103.85,
-   "users": 120,
-   "views": 120
+   "users": 121,
+   "views": 121
   },
   {
    "city": "London",
@@ -66,8 +66,8 @@
    "cc": "CN",
    "lat": 39.907,
    "lon": 116.397,
-   "users": 6,
-   "views": 6
+   "users": 7,
+   "views": 7
   },
   {
    "city": "Glenview",
@@ -97,6 +97,24 @@
    "views": 10
   },
   {
+   "city": "Hong Kong",
+   "country": "Hong Kong",
+   "cc": "HK",
+   "lat": 22.278,
+   "lon": 114.175,
+   "users": 4,
+   "views": 7
+  },
+  {
+   "city": "",
+   "country": "Germany",
+   "cc": "DE",
+   "lat": 52.524,
+   "lon": 13.411,
+   "users": 4,
+   "views": 5
+  },
+  {
    "city": "Shenzhen",
    "country": "China",
    "cc": "CN",
@@ -115,20 +133,20 @@
    "views": 4
   },
   {
-   "city": "Hong Kong",
-   "country": "Hong Kong",
-   "cc": "HK",
-   "lat": 22.278,
-   "lon": 114.175,
-   "users": 3,
-   "views": 6
-  },
-  {
    "city": "Dublin",
    "country": "Ireland",
    "cc": "IE",
    "lat": 53.333,
    "lon": -6.249,
+   "users": 3,
+   "views": 3
+  },
+  {
+   "city": "Munich",
+   "country": "Germany",
+   "cc": "DE",
+   "lat": 48.137,
+   "lon": 11.575,
    "users": 3,
    "views": 3
   },
@@ -220,7 +238,7 @@
    "lat": -27.468,
    "lon": 153.028,
    "users": 1,
-   "views": 8
+   "views": 9
   },
   {
    "city": "Strasbourg",
@@ -554,14 +572,23 @@
    "lon": -122.347,
    "users": 1,
    "views": 0
+  },
+  {
+   "city": "Xiamen",
+   "country": "China",
+   "cc": "CN",
+   "lat": 24.48,
+   "lon": 118.082,
+   "users": 1,
+   "views": 0
   }
  ],
  "countries": [
   {
    "cc": "SG",
    "country": "Singapore",
-   "users": 120,
-   "views": 120
+   "users": 121,
+   "views": 121
   },
   {
    "cc": "US",
@@ -578,26 +605,26 @@
   {
    "cc": "CN",
    "country": "China",
-   "users": 24,
-   "views": 27
+   "users": 26,
+   "views": 28
   },
   {
    "cc": "DE",
    "country": "Germany",
+   "users": 11,
+   "views": 11
+  },
+  {
+   "cc": "HK",
+   "country": "Hong Kong",
    "users": 4,
-   "views": 3
+   "views": 7
   },
   {
    "cc": "JP",
    "country": "Japan",
    "users": 4,
    "views": 4
-  },
-  {
-   "cc": "HK",
-   "country": "Hong Kong",
-   "users": 3,
-   "views": 6
   },
   {
    "cc": "IE",
@@ -627,7 +654,7 @@
    "cc": "AU",
    "country": "Australia",
    "users": 1,
-   "views": 8
+   "views": 9
   },
   {
    "cc": "BD",
