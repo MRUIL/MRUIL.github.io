@@ -1,7 +1,7 @@
 {
  "source": "Google Analytics 4 (city-level aggregates)",
  "since": "2026-09-19",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "home": {
   "city": "London",
   "country": "United Kingdom",
@@ -9,10 +9,10 @@
   "lon": -0.1278
  },
  "totals": {
-  "users": 260,
-  "views": 347,
-  "cities": 59,
-  "countries": 15
+  "users": 264,
+  "views": 351,
+  "cities": 60,
+  "countries": 16
  },
  "points": [
   {
@@ -39,8 +39,8 @@
    "cc": "US",
    "lat": 41.262,
    "lon": -95.861,
-   "users": 15,
-   "views": 15
+   "users": 16,
+   "views": 16
   },
   {
    "city": "Shanghai",
@@ -75,8 +75,8 @@
    "cc": "US",
    "lat": 42.07,
    "lon": -87.788,
-   "users": 6,
-   "views": 6
+   "users": 7,
+   "views": 7
   },
   {
    "city": "Bath",
@@ -296,6 +296,15 @@
   },
   {
    "city": "",
+   "country": "Switzerland",
+   "cc": "CH",
+   "lat": 46.948,
+   "lon": 7.447,
+   "users": 1,
+   "views": 1
+  },
+  {
+   "city": "",
    "country": "Bangladesh",
    "cc": "BD",
    "lat": 23.71,
@@ -372,6 +381,15 @@
    "cc": "US",
    "lat": 29.763,
    "lon": -95.363,
+   "users": 1,
+   "views": 1
+  },
+  {
+   "city": "Jacksonville",
+   "country": "United States",
+   "cc": "US",
+   "lat": 30.332,
+   "lon": -81.656,
    "users": 1,
    "views": 1
   },
@@ -593,8 +611,8 @@
   {
    "cc": "US",
    "country": "United States",
-   "users": 57,
-   "views": 71
+   "users": 60,
+   "views": 74
   },
   {
    "cc": "GB",
@@ -659,6 +677,12 @@
   {
    "cc": "BD",
    "country": "Bangladesh",
+   "users": 1,
+   "views": 1
+  },
+  {
+   "cc": "CH",
+   "country": "Switzerland",
    "users": 1,
    "views": 1
   },
