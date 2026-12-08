@@ -1,7 +1,7 @@
 {
  "source": "Google Analytics 4 (city-level aggregates)",
  "since": "2026-09-19",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "home": {
   "city": "London",
   "country": "United Kingdom",
@@ -9,9 +9,9 @@
   "lon": -0.1278
  },
  "totals": {
-  "users": 265,
-  "views": 353,
-  "cities": 60,
+  "users": 281,
+  "views": 372,
+  "cities": 66,
   "countries": 16
  },
  "points": [
@@ -21,8 +21,8 @@
    "cc": "SG",
    "lat": 1.29,
    "lon": 103.85,
-   "users": 121,
-   "views": 121
+   "users": 123,
+   "views": 123
   },
   {
    "city": "London",
@@ -30,8 +30,8 @@
    "cc": "GB",
    "lat": 51.509,
    "lon": -0.126,
-   "users": 21,
-   "views": 59
+   "users": 22,
+   "views": 60
   },
   {
    "city": "Council Bluffs",
@@ -58,6 +58,15 @@
    "lat": 31.222,
    "lon": 121.458,
    "users": 8,
+   "views": 8
+  },
+  {
+   "city": "Berlin",
+   "country": "Germany",
+   "cc": "DE",
+   "lat": 52.524,
+   "lon": 13.411,
+   "users": 7,
    "views": 8
   },
   {
@@ -88,6 +97,24 @@
    "views": 7
   },
   {
+   "city": "Munich",
+   "country": "Germany",
+   "cc": "DE",
+   "lat": 48.137,
+   "lon": 11.575,
+   "users": 5,
+   "views": 6
+  },
+  {
+   "city": "Heidelberg",
+   "country": "Germany",
+   "cc": "DE",
+   "lat": 49.408,
+   "lon": 8.691,
+   "users": 5,
+   "views": 5
+  },
+  {
    "city": "Richmond",
    "country": "United States",
    "cc": "US",
@@ -104,15 +131,6 @@
    "lon": 114.175,
    "users": 4,
    "views": 7
-  },
-  {
-   "city": "",
-   "country": "Germany",
-   "cc": "DE",
-   "lat": 52.524,
-   "lon": 13.411,
-   "users": 4,
-   "views": 5
   },
   {
    "city": "Shenzhen",
@@ -133,6 +151,15 @@
    "views": 4
   },
   {
+   "city": "Dresden",
+   "country": "Germany",
+   "cc": "DE",
+   "lat": 51.051,
+   "lon": 13.738,
+   "users": 3,
+   "views": 3
+  },
+  {
    "city": "Dublin",
    "country": "Ireland",
    "cc": "IE",
@@ -142,11 +169,11 @@
    "views": 3
   },
   {
-   "city": "Munich",
-   "country": "Germany",
-   "cc": "DE",
-   "lat": 48.137,
-   "lon": 11.575,
+   "city": "Los Angeles",
+   "country": "United States",
+   "cc": "US",
+   "lat": 34.052,
+   "lon": -118.244,
    "users": 3,
    "views": 3
   },
@@ -196,24 +223,6 @@
    "views": 2
   },
   {
-   "city": "Heidelberg",
-   "country": "Germany",
-   "cc": "DE",
-   "lat": 49.408,
-   "lon": 8.691,
-   "users": 2,
-   "views": 2
-  },
-  {
-   "city": "Los Angeles",
-   "country": "United States",
-   "cc": "US",
-   "lat": 34.052,
-   "lon": -118.244,
-   "users": 2,
-   "views": 2
-  },
-  {
    "city": "Luoyang",
    "country": "China",
    "cc": "CN",
@@ -221,6 +230,15 @@
    "lon": 112.437,
    "users": 2,
    "views": 2
+  },
+  {
+   "city": "Baden-Baden",
+   "country": "Germany",
+   "cc": "DE",
+   "lat": 48.761,
+   "lon": 8.24,
+   "users": 2,
+   "views": 1
   },
   {
    "city": "Hangzhou",
@@ -354,6 +372,15 @@
    "cc": "US",
    "lat": 39.759,
    "lon": -84.192,
+   "users": 1,
+   "views": 1
+  },
+  {
+   "city": "Dossenheim",
+   "country": "Germany",
+   "cc": "DE",
+   "lat": 49.45,
+   "lon": 8.675,
    "users": 1,
    "views": 1
   },
@@ -493,6 +520,15 @@
    "views": 1
   },
   {
+   "city": "Shibuya",
+   "country": "Japan",
+   "cc": "JP",
+   "lat": 35.659,
+   "lon": 139.707,
+   "users": 1,
+   "views": 1
+  },
+  {
    "city": "Spencer",
    "country": "United States",
    "cc": "US",
@@ -574,11 +610,11 @@
    "views": 1
   },
   {
-   "city": "Baden-Baden",
+   "city": "Augsburg",
    "country": "Germany",
    "cc": "DE",
-   "lat": 48.761,
-   "lon": 8.24,
+   "lat": 48.372,
+   "lon": 10.899,
    "users": 1,
    "views": 0
   },
@@ -588,6 +624,15 @@
    "cc": "US",
    "lat": 47.47,
    "lon": -122.347,
+   "users": 1,
+   "views": 0
+  },
+  {
+   "city": "Kaufbeuren",
+   "country": "Germany",
+   "cc": "DE",
+   "lat": 47.882,
+   "lon": 10.622,
    "users": 1,
    "views": 0
   },
@@ -605,20 +650,20 @@
   {
    "cc": "SG",
    "country": "Singapore",
-   "users": 121,
-   "views": 121
+   "users": 123,
+   "views": 123
   },
   {
    "cc": "US",
    "country": "United States",
-   "users": 60,
-   "views": 74
+   "users": 61,
+   "views": 75
   },
   {
    "cc": "GB",
    "country": "United Kingdom",
-   "users": 31,
-   "views": 74
+   "users": 32,
+   "views": 75
   },
   {
    "cc": "CN",
@@ -629,20 +674,20 @@
   {
    "cc": "DE",
    "country": "Germany",
-   "users": 11,
-   "views": 11
+   "users": 23,
+   "views": 25
+  },
+  {
+   "cc": "JP",
+   "country": "Japan",
+   "users": 5,
+   "views": 5
   },
   {
    "cc": "HK",
    "country": "Hong Kong",
    "users": 4,
    "views": 7
-  },
-  {
-   "cc": "JP",
-   "country": "Japan",
-   "users": 4,
-   "views": 4
   },
   {
    "cc": "IE",
