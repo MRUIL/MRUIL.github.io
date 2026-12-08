@@ -9,9 +9,9 @@
   "lon": -0.1278
  },
  "totals": {
-  "users": 281,
-  "views": 372,
-  "cities": 66,
+  "users": 285,
+  "views": 377,
+  "cities": 67,
   "countries": 16
  },
  "points": [
@@ -88,6 +88,24 @@
    "views": 7
   },
   {
+   "city": "Dresden",
+   "country": "Germany",
+   "cc": "DE",
+   "lat": 51.051,
+   "lon": 13.738,
+   "users": 6,
+   "views": 7
+  },
+  {
+   "city": "Heidelberg",
+   "country": "Germany",
+   "cc": "DE",
+   "lat": 49.408,
+   "lon": 8.691,
+   "users": 6,
+   "views": 6
+  },
+  {
    "city": "Bath",
    "country": "United Kingdom",
    "cc": "GB",
@@ -104,15 +122,6 @@
    "lon": 11.575,
    "users": 5,
    "views": 6
-  },
-  {
-   "city": "Heidelberg",
-   "country": "Germany",
-   "cc": "DE",
-   "lat": 49.408,
-   "lon": 8.691,
-   "users": 5,
-   "views": 5
   },
   {
    "city": "Richmond",
@@ -149,15 +158,6 @@
    "lon": 113.25,
    "users": 4,
    "views": 4
-  },
-  {
-   "city": "Dresden",
-   "country": "Germany",
-   "cc": "DE",
-   "lat": 51.051,
-   "lon": 13.738,
-   "users": 3,
-   "views": 3
   },
   {
    "city": "Dublin",
@@ -628,6 +628,15 @@
    "views": 0
   },
   {
+   "city": "Essen",
+   "country": "Germany",
+   "cc": "DE",
+   "lat": 51.457,
+   "lon": 7.012,
+   "users": 1,
+   "views": 0
+  },
+  {
    "city": "Kaufbeuren",
    "country": "Germany",
    "cc": "DE",
@@ -674,8 +683,8 @@
   {
    "cc": "DE",
    "country": "Germany",
-   "users": 23,
-   "views": 25
+   "users": 27,
+   "views": 30
   },
   {
    "cc": "JP",
