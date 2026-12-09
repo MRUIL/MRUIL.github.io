@@ -1,7 +1,7 @@
 {
  "source": "Google Analytics 4 (city-level aggregates)",
  "since": "2026-09-19",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "home": {
   "city": "London",
   "country": "United Kingdom",
@@ -9,8 +9,8 @@
   "lon": -0.1278
  },
  "totals": {
-  "users": 285,
-  "views": 377,
+  "users": 288,
+  "views": 382,
   "cities": 67,
   "countries": 16
  },
@@ -31,7 +31,7 @@
    "lat": 51.509,
    "lon": -0.126,
    "users": 22,
-   "views": 60
+   "views": 62
   },
   {
    "city": "Council Bluffs",
@@ -70,6 +70,15 @@
    "views": 8
   },
   {
+   "city": "Dresden",
+   "country": "Germany",
+   "cc": "DE",
+   "lat": 51.051,
+   "lon": 13.738,
+   "users": 7,
+   "views": 8
+  },
+  {
    "city": "",
    "country": "United States",
    "cc": "US",
@@ -88,22 +97,22 @@
    "views": 7
   },
   {
-   "city": "Dresden",
-   "country": "Germany",
-   "cc": "DE",
-   "lat": 51.051,
-   "lon": 13.738,
-   "users": 6,
-   "views": 7
-  },
-  {
    "city": "Heidelberg",
    "country": "Germany",
    "cc": "DE",
    "lat": 49.408,
    "lon": 8.691,
+   "users": 7,
+   "views": 7
+  },
+  {
+   "city": "Munich",
+   "country": "Germany",
+   "cc": "DE",
+   "lat": 48.137,
+   "lon": 11.575,
    "users": 6,
-   "views": 6
+   "views": 7
   },
   {
    "city": "Bath",
@@ -113,15 +122,6 @@
    "lon": -2.362,
    "users": 5,
    "views": 7
-  },
-  {
-   "city": "Munich",
-   "country": "Germany",
-   "cc": "DE",
-   "lat": 48.137,
-   "lon": 11.575,
-   "users": 5,
-   "views": 6
   },
   {
    "city": "Richmond",
@@ -672,19 +672,19 @@
    "cc": "GB",
    "country": "United Kingdom",
    "users": 32,
-   "views": 75
+   "views": 77
+  },
+  {
+   "cc": "DE",
+   "country": "Germany",
+   "users": 30,
+   "views": 33
   },
   {
    "cc": "CN",
    "country": "China",
    "users": 27,
    "views": 29
-  },
-  {
-   "cc": "DE",
-   "country": "Germany",
-   "users": 27,
-   "views": 30
   },
   {
    "cc": "JP",
