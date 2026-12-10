@@ -9,9 +9,9 @@
   "lon": -0.1278
  },
  "totals": {
-  "users": 295,
-  "views": 392,
-  "cities": 69,
+  "users": 298,
+  "views": 399,
+  "cities": 70,
   "countries": 17
  },
  "points": [
@@ -43,6 +43,24 @@
    "views": 16
   },
   {
+   "city": "Beijing",
+   "country": "China",
+   "cc": "CN",
+   "lat": 39.907,
+   "lon": 116.397,
+   "users": 10,
+   "views": 13
+  },
+  {
+   "city": "Munich",
+   "country": "Germany",
+   "cc": "DE",
+   "lat": 48.137,
+   "lon": 11.575,
+   "users": 10,
+   "views": 11
+  },
+  {
    "city": "Dresden",
    "country": "Germany",
    "cc": "DE",
@@ -52,31 +70,22 @@
    "views": 11
   },
   {
-   "city": "Munich",
-   "country": "Germany",
-   "cc": "DE",
-   "lat": 48.137,
-   "lon": 11.575,
-   "users": 9,
-   "views": 10
-  },
-  {
-   "city": "Beijing",
-   "country": "China",
-   "cc": "CN",
-   "lat": 39.907,
-   "lon": 116.397,
-   "users": 8,
-   "views": 8
-  },
-  {
    "city": "Shanghai",
    "country": "China",
    "cc": "CN",
    "lat": 31.222,
    "lon": 121.458,
-   "users": 8,
+   "users": 9,
    "views": 8
+  },
+  {
+   "city": "Heidelberg",
+   "country": "Germany",
+   "cc": "DE",
+   "lat": 49.408,
+   "lon": 8.691,
+   "users": 8,
+   "views": 7
   },
   {
    "city": "Berlin",
@@ -102,15 +111,6 @@
    "cc": "US",
    "lat": 42.07,
    "lon": -87.788,
-   "users": 7,
-   "views": 7
-  },
-  {
-   "city": "Heidelberg",
-   "country": "Germany",
-   "cc": "DE",
-   "lat": 49.408,
-   "lon": 8.691,
    "users": 7,
    "views": 7
   },
@@ -628,6 +628,15 @@
    "views": 1
   },
   {
+   "city": "Xi'An",
+   "country": "China",
+   "cc": "CN",
+   "lat": 34.258,
+   "lon": 108.929,
+   "users": 1,
+   "views": 1
+  },
+  {
    "city": "Augsburg",
    "country": "Germany",
    "cc": "DE",
@@ -689,8 +698,8 @@
   {
    "cc": "DE",
    "country": "Germany",
-   "users": 34,
-   "views": 40
+   "users": 35,
+   "views": 41
   },
   {
    "cc": "GB",
@@ -701,8 +710,8 @@
   {
    "cc": "CN",
    "country": "China",
-   "users": 27,
-   "views": 29
+   "users": 29,
+   "views": 35
   },
   {
    "cc": "JP",
