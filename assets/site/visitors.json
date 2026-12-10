@@ -1,7 +1,7 @@
 {
  "source": "Google Analytics 4 (city-level aggregates)",
  "since": "2026-09-19",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "home": {
   "city": "London",
   "country": "United Kingdom",
@@ -9,10 +9,10 @@
   "lon": -0.1278
  },
  "totals": {
-  "users": 288,
-  "views": 382,
-  "cities": 67,
-  "countries": 16
+  "users": 295,
+  "views": 392,
+  "cities": 69,
+  "countries": 17
  },
  "points": [
   {
@@ -43,6 +43,24 @@
    "views": 16
   },
   {
+   "city": "Dresden",
+   "country": "Germany",
+   "cc": "DE",
+   "lat": 51.051,
+   "lon": 13.738,
+   "users": 9,
+   "views": 11
+  },
+  {
+   "city": "Munich",
+   "country": "Germany",
+   "cc": "DE",
+   "lat": 48.137,
+   "lon": 11.575,
+   "users": 9,
+   "views": 10
+  },
+  {
    "city": "Beijing",
    "country": "China",
    "cc": "CN",
@@ -66,15 +84,6 @@
    "cc": "DE",
    "lat": 52.524,
    "lon": 13.411,
-   "users": 7,
-   "views": 8
-  },
-  {
-   "city": "Dresden",
-   "country": "Germany",
-   "cc": "DE",
-   "lat": 51.051,
-   "lon": 13.738,
    "users": 7,
    "views": 8
   },
@@ -103,15 +112,6 @@
    "lat": 49.408,
    "lon": 8.691,
    "users": 7,
-   "views": 7
-  },
-  {
-   "city": "Munich",
-   "country": "Germany",
-   "cc": "DE",
-   "lat": 48.137,
-   "lon": 11.575,
-   "users": 6,
    "views": 7
   },
   {
@@ -149,6 +149,15 @@
    "lon": 114.068,
    "users": 4,
    "views": 5
+  },
+  {
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "cc": "NL",
+   "lat": 52.374,
+   "lon": 4.89,
+   "users": 4,
+   "views": 4
   },
   {
    "city": "Guangzhou",
@@ -194,15 +203,6 @@
    "lon": -112.074,
    "users": 2,
    "views": 3
-  },
-  {
-   "city": "Amsterdam",
-   "country": "Netherlands",
-   "cc": "NL",
-   "lat": 52.374,
-   "lon": 4.89,
-   "users": 2,
-   "views": 2
   },
   {
    "city": "Ashburn",
@@ -385,6 +385,15 @@
    "views": 1
   },
   {
+   "city": "Frankfurt am Main",
+   "country": "Germany",
+   "cc": "DE",
+   "lat": 50.116,
+   "lon": 8.684,
+   "users": 1,
+   "views": 1
+  },
+  {
    "city": "Franklin",
    "country": "United States",
    "cc": "US",
@@ -435,6 +444,15 @@
    "cc": "JP",
    "lat": 35.521,
    "lon": 139.717,
+   "users": 1,
+   "views": 1
+  },
+  {
+   "city": "Lahore",
+   "country": "Pakistan",
+   "cc": "PK",
+   "lat": 31.558,
+   "lon": 74.351,
    "users": 1,
    "views": 1
   },
@@ -669,16 +687,16 @@
    "views": 75
   },
   {
+   "cc": "DE",
+   "country": "Germany",
+   "users": 34,
+   "views": 40
+  },
+  {
    "cc": "GB",
    "country": "United Kingdom",
    "users": 32,
    "views": 77
-  },
-  {
-   "cc": "DE",
-   "country": "Germany",
-   "users": 30,
-   "views": 33
   },
   {
    "cc": "CN",
@@ -699,6 +717,12 @@
    "views": 7
   },
   {
+   "cc": "NL",
+   "country": "Netherlands",
+   "users": 4,
+   "views": 4
+  },
+  {
    "cc": "IE",
    "country": "Ireland",
    "users": 3,
@@ -709,12 +733,6 @@
    "country": "France",
    "users": 2,
    "views": 8
-  },
-  {
-   "cc": "NL",
-   "country": "Netherlands",
-   "users": 2,
-   "views": 2
   },
   {
    "cc": "TW",
@@ -749,6 +767,12 @@
   {
    "cc": "IT",
    "country": "Italy",
+   "users": 1,
+   "views": 1
+  },
+  {
+   "cc": "PK",
+   "country": "Pakistan",
    "users": 1,
    "views": 1
   }
