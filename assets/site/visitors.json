@@ -1,7 +1,7 @@
 {
  "source": "Google Analytics 4 (city-level aggregates)",
  "since": "2026-09-19",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "home": {
   "city": "London",
   "country": "United Kingdom",
@@ -9,9 +9,9 @@
   "lon": -0.1278
  },
  "totals": {
-  "users": 298,
-  "views": 399,
-  "cities": 70,
+  "users": 300,
+  "views": 404,
+  "cities": 71,
   "countries": 17
  },
  "points": [
@@ -43,6 +43,15 @@
    "views": 16
   },
   {
+   "city": "Munich",
+   "country": "Germany",
+   "cc": "DE",
+   "lat": 48.137,
+   "lon": 11.575,
+   "users": 11,
+   "views": 14
+  },
+  {
    "city": "Beijing",
    "country": "China",
    "cc": "CN",
@@ -50,15 +59,6 @@
    "lon": 116.397,
    "users": 10,
    "views": 13
-  },
-  {
-   "city": "Munich",
-   "country": "Germany",
-   "cc": "DE",
-   "lat": 48.137,
-   "lon": 11.575,
-   "users": 10,
-   "views": 11
   },
   {
    "city": "Dresden",
@@ -79,6 +79,15 @@
    "views": 8
   },
   {
+   "city": "Berlin",
+   "country": "Germany",
+   "cc": "DE",
+   "lat": 52.524,
+   "lon": 13.411,
+   "users": 8,
+   "views": 9
+  },
+  {
    "city": "Heidelberg",
    "country": "Germany",
    "cc": "DE",
@@ -86,15 +95,6 @@
    "lon": 8.691,
    "users": 8,
    "views": 7
-  },
-  {
-   "city": "Berlin",
-   "country": "Germany",
-   "cc": "DE",
-   "lat": 52.524,
-   "lon": 13.411,
-   "users": 7,
-   "views": 8
   },
   {
    "city": "",
@@ -381,6 +381,15 @@
    "cc": "DE",
    "lat": 49.45,
    "lon": 8.675,
+   "users": 1,
+   "views": 1
+  },
+  {
+   "city": "Foggia",
+   "country": "Italy",
+   "cc": "IT",
+   "lat": 41.458,
+   "lon": 15.552,
    "users": 1,
    "views": 1
   },
@@ -698,8 +707,8 @@
   {
    "cc": "DE",
    "country": "Germany",
-   "users": 35,
-   "views": 41
+   "users": 36,
+   "views": 45
   },
   {
    "cc": "GB",
@@ -744,6 +753,12 @@
    "views": 8
   },
   {
+   "cc": "IT",
+   "country": "Italy",
+   "users": 2,
+   "views": 2
+  },
+  {
    "cc": "TW",
    "country": "Taiwan",
    "users": 2,
@@ -770,12 +785,6 @@
   {
    "cc": "ES",
    "country": "Spain",
-   "users": 1,
-   "views": 1
-  },
-  {
-   "cc": "IT",
-   "country": "Italy",
    "users": 1,
    "views": 1
   },
