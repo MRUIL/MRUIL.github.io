@@ -1,7 +1,7 @@
 {
  "source": "Google Analytics 4 (city-level aggregates)",
  "since": "2026-09-19",
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "home": {
   "city": "London",
   "country": "United Kingdom",
@@ -9,9 +9,9 @@
   "lon": -0.1278
  },
  "totals": {
-  "users": 300,
-  "views": 404,
-  "cities": 71,
+  "users": 301,
+  "views": 406,
+  "cities": 72,
   "countries": 17
  },
  "points": [
@@ -31,7 +31,7 @@
    "lat": 51.509,
    "lon": -0.126,
    "users": 22,
-   "views": 62
+   "views": 63
   },
   {
    "city": "Council Bluffs",
@@ -439,6 +439,15 @@
    "views": 1
   },
   {
+   "city": "Jinhua",
+   "country": "China",
+   "cc": "CN",
+   "lat": 29.107,
+   "lon": 119.644,
+   "users": 1,
+   "views": 1
+  },
+  {
    "city": "Kansas City",
    "country": "United States",
    "cc": "US",
@@ -714,13 +723,13 @@
    "cc": "GB",
    "country": "United Kingdom",
    "users": 32,
-   "views": 77
+   "views": 78
   },
   {
    "cc": "CN",
    "country": "China",
-   "users": 29,
-   "views": 35
+   "users": 30,
+   "views": 36
   },
   {
    "cc": "JP",
