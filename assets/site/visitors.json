@@ -10,7 +10,7 @@
  },
  "totals": {
   "users": 301,
-  "views": 406,
+  "views": 407,
   "cities": 72,
   "countries": 17
  },
@@ -124,6 +124,15 @@
    "views": 7
   },
   {
+   "city": "Shenzhen",
+   "country": "China",
+   "cc": "CN",
+   "lat": 22.546,
+   "lon": 114.068,
+   "users": 5,
+   "views": 6
+  },
+  {
    "city": "Richmond",
    "country": "United States",
    "cc": "US",
@@ -140,15 +149,6 @@
    "lon": 114.175,
    "users": 4,
    "views": 7
-  },
-  {
-   "city": "Shenzhen",
-   "country": "China",
-   "cc": "CN",
-   "lat": 22.546,
-   "lon": 114.068,
-   "users": 4,
-   "views": 5
   },
   {
    "city": "Amsterdam",
@@ -729,7 +729,7 @@
    "cc": "CN",
    "country": "China",
    "users": 30,
-   "views": 36
+   "views": 37
   },
   {
    "cc": "JP",
