@@ -1,7 +1,7 @@
 {
  "source": "Google Analytics 4 (city-level aggregates)",
  "since": "2026-09-19",
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "home": {
   "city": "London",
   "country": "United Kingdom",
@@ -9,8 +9,8 @@
   "lon": -0.1278
  },
  "totals": {
-  "users": 301,
-  "views": 407,
+  "users": 305,
+  "views": 411,
   "cities": 72,
   "countries": 17
  },
@@ -43,6 +43,15 @@
    "views": 16
   },
   {
+   "city": "Beijing",
+   "country": "China",
+   "cc": "CN",
+   "lat": 39.907,
+   "lon": 116.397,
+   "users": 12,
+   "views": 15
+  },
+  {
    "city": "Munich",
    "country": "Germany",
    "cc": "DE",
@@ -52,13 +61,13 @@
    "views": 14
   },
   {
-   "city": "Beijing",
+   "city": "Shanghai",
    "country": "China",
    "cc": "CN",
-   "lat": 39.907,
-   "lon": 116.397,
-   "users": 10,
-   "views": 13
+   "lat": 31.222,
+   "lon": 121.458,
+   "users": 11,
+   "views": 10
   },
   {
    "city": "Dresden",
@@ -68,15 +77,6 @@
    "lon": 13.738,
    "users": 9,
    "views": 11
-  },
-  {
-   "city": "Shanghai",
-   "country": "China",
-   "cc": "CN",
-   "lat": 31.222,
-   "lon": 121.458,
-   "users": 9,
-   "views": 8
   },
   {
    "city": "Berlin",
@@ -720,16 +720,16 @@
    "views": 45
   },
   {
+   "cc": "CN",
+   "country": "China",
+   "users": 34,
+   "views": 41
+  },
+  {
    "cc": "GB",
    "country": "United Kingdom",
    "users": 32,
    "views": 78
-  },
-  {
-   "cc": "CN",
-   "country": "China",
-   "users": 30,
-   "views": 37
   },
   {
    "cc": "JP",
