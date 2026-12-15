@@ -1,7 +1,7 @@
 {
  "source": "Google Analytics 4 (city-level aggregates)",
  "since": "2026-09-19",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "home": {
   "city": "London",
   "country": "United Kingdom",
@@ -9,8 +9,8 @@
   "lon": -0.1278
  },
  "totals": {
-  "users": 305,
-  "views": 411,
+  "users": 306,
+  "views": 413,
   "cities": 72,
   "countries": 17
  },
@@ -31,7 +31,7 @@
    "lat": 51.509,
    "lon": -0.126,
    "users": 22,
-   "views": 63
+   "views": 64
   },
   {
    "city": "Council Bluffs",
@@ -48,8 +48,8 @@
    "cc": "CN",
    "lat": 39.907,
    "lon": 116.397,
-   "users": 12,
-   "views": 15
+   "users": 13,
+   "views": 16
   },
   {
    "city": "Munich",
@@ -722,14 +722,14 @@
   {
    "cc": "CN",
    "country": "China",
-   "users": 34,
-   "views": 41
+   "users": 35,
+   "views": 42
   },
   {
    "cc": "GB",
    "country": "United Kingdom",
    "users": 32,
-   "views": 78
+   "views": 79
   },
   {
    "cc": "JP",
