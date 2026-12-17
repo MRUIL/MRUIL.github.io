@@ -10,7 +10,7 @@
  },
  "totals": {
   "users": 307,
-  "views": 420,
+  "views": 423,
   "cities": 72,
   "countries": 17
  },
@@ -31,7 +31,7 @@
    "lat": 51.509,
    "lon": -0.126,
    "users": 23,
-   "views": 71
+   "views": 74
   },
   {
    "city": "Council Bluffs",
@@ -729,7 +729,7 @@
    "cc": "GB",
    "country": "United Kingdom",
    "users": 33,
-   "views": 86
+   "views": 89
   },
   {
    "cc": "JP",
