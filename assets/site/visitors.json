@@ -9,9 +9,9 @@
   "lon": -0.1278
  },
  "totals": {
-  "users": 307,
-  "views": 424,
-  "cities": 72,
+  "users": 308,
+  "views": 425,
+  "cities": 73,
   "countries": 17
  },
  "points": [
@@ -385,6 +385,15 @@
    "views": 1
   },
   {
+   "city": "Florence-Graham",
+   "country": "United States",
+   "cc": "US",
+   "lat": 33.968,
+   "lon": -118.244,
+   "users": 1,
+   "views": 1
+  },
+  {
    "city": "Foggia",
    "country": "Italy",
    "cc": "IT",
@@ -710,8 +719,8 @@
   {
    "cc": "US",
    "country": "United States",
-   "users": 61,
-   "views": 75
+   "users": 62,
+   "views": 76
   },
   {
    "cc": "DE",
