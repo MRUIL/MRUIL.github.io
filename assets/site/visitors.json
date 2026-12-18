@@ -1,7 +1,7 @@
 {
  "source": "Google Analytics 4 (city-level aggregates)",
  "since": "2026-09-19",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "home": {
   "city": "London",
   "country": "United Kingdom",
@@ -10,7 +10,7 @@
  },
  "totals": {
   "users": 307,
-  "views": 423,
+  "views": 424,
   "cities": 72,
   "countries": 17
  },
@@ -31,7 +31,7 @@
    "lat": 51.509,
    "lon": -0.126,
    "users": 23,
-   "views": 74
+   "views": 75
   },
   {
    "city": "Council Bluffs",
@@ -729,7 +729,7 @@
    "cc": "GB",
    "country": "United Kingdom",
    "users": 33,
-   "views": 89
+   "views": 90
   },
   {
    "cc": "JP",
