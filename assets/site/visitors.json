@@ -9,10 +9,10 @@
   "lon": -0.1278
  },
  "totals": {
-  "users": 308,
-  "views": 425,
-  "cities": 73,
-  "countries": 17
+  "users": 310,
+  "views": 429,
+  "cities": 74,
+  "countries": 18
  },
  "points": [
   {
@@ -31,7 +31,7 @@
    "lat": 51.509,
    "lon": -0.126,
    "users": 23,
-   "views": 75
+   "views": 77
   },
   {
    "city": "Council Bluffs",
@@ -228,6 +228,15 @@
    "cc": "CN",
    "lat": 34.673,
    "lon": 112.437,
+   "users": 2,
+   "views": 2
+  },
+  {
+   "city": "Shenyang",
+   "country": "China",
+   "cc": "CN",
+   "lat": 41.792,
+   "lon": 123.433,
    "users": 2,
    "views": 2
   },
@@ -547,20 +556,20 @@
    "views": 1
   },
   {
+   "city": "San Juan",
+   "country": "Puerto Rico",
+   "cc": "PR",
+   "lat": 18.466,
+   "lon": -66.106,
+   "users": 1,
+   "views": 1
+  },
+  {
    "city": "Santa Clara",
    "country": "United States",
    "cc": "US",
    "lat": 37.354,
    "lon": -121.955,
-   "users": 1,
-   "views": 1
-  },
-  {
-   "city": "Shenyang",
-   "country": "China",
-   "cc": "CN",
-   "lat": 41.792,
-   "lon": 123.433,
    "users": 1,
    "views": 1
   },
@@ -723,22 +732,22 @@
    "views": 76
   },
   {
+   "cc": "CN",
+   "country": "China",
+   "users": 36,
+   "views": 43
+  },
+  {
    "cc": "DE",
    "country": "Germany",
    "users": 36,
    "views": 45
   },
   {
-   "cc": "CN",
-   "country": "China",
-   "users": 35,
-   "views": 42
-  },
-  {
    "cc": "GB",
    "country": "United Kingdom",
    "users": 33,
-   "views": 90
+   "views": 92
   },
   {
    "cc": "JP",
@@ -809,6 +818,12 @@
   {
    "cc": "PK",
    "country": "Pakistan",
+   "users": 1,
+   "views": 1
+  },
+  {
+   "cc": "PR",
+   "country": "Puerto Rico",
    "users": 1,
    "views": 1
   }
