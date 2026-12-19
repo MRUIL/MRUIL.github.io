@@ -9,8 +9,8 @@
   "lon": -0.1278
  },
  "totals": {
-  "users": 310,
-  "views": 429,
+  "users": 311,
+  "views": 431,
   "cities": 74,
   "countries": 18
  },
@@ -48,8 +48,8 @@
    "cc": "CN",
    "lat": 39.907,
    "lon": 116.397,
-   "users": 13,
-   "views": 16
+   "users": 14,
+   "views": 17
   },
   {
    "city": "Munich",
@@ -283,7 +283,7 @@
    "lat": 33.749,
    "lon": -84.388,
    "users": 1,
-   "views": 4
+   "views": 5
   },
   {
    "city": "Brookhaven",
@@ -729,13 +729,13 @@
    "cc": "US",
    "country": "United States",
    "users": 62,
-   "views": 76
+   "views": 77
   },
   {
    "cc": "CN",
    "country": "China",
-   "users": 36,
-   "views": 43
+   "users": 37,
+   "views": 44
   },
   {
    "cc": "DE",
