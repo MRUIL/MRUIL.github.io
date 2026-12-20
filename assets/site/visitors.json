@@ -10,7 +10,7 @@
  },
  "totals": {
   "users": 313,
-  "views": 433,
+  "views": 434,
   "cities": 74,
   "countries": 18
  },
@@ -148,7 +148,7 @@
    "lat": 22.278,
    "lon": 114.175,
    "users": 4,
-   "views": 7
+   "views": 8
   },
   {
    "city": "Amsterdam",
@@ -759,7 +759,7 @@
    "cc": "HK",
    "country": "Hong Kong",
    "users": 4,
-   "views": 7
+   "views": 8
   },
   {
    "cc": "NL",
