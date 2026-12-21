@@ -9,9 +9,9 @@
   "lon": -0.1278
  },
  "totals": {
-  "users": 315,
-  "views": 436,
-  "cities": 75,
+  "users": 316,
+  "views": 438,
+  "cities": 76,
   "countries": 18
  },
  "points": [
@@ -139,7 +139,7 @@
    "lat": 37.554,
    "lon": -77.46,
    "users": 4,
-   "views": 10
+   "views": 11
   },
   {
    "city": "Hong Kong",
@@ -520,6 +520,15 @@
    "views": 1
   },
   {
+   "city": "North Charleston",
+   "country": "United States",
+   "cc": "US",
+   "lat": 32.855,
+   "lon": -79.975,
+   "users": 1,
+   "views": 1
+  },
+  {
    "city": "Northbrook",
    "country": "United States",
    "cc": "US",
@@ -737,8 +746,8 @@
   {
    "cc": "US",
    "country": "United States",
-   "users": 63,
-   "views": 78
+   "users": 64,
+   "views": 80
   },
   {
    "cc": "CN",
