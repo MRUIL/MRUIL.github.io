@@ -1,7 +1,7 @@
 {
  "source": "Google Analytics 4 (city-level aggregates)",
  "since": "2026-09-19",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "home": {
   "city": "London",
   "country": "United Kingdom",
@@ -9,9 +9,9 @@
   "lon": -0.1278
  },
  "totals": {
-  "users": 313,
-  "views": 434,
-  "cities": 74,
+  "users": 315,
+  "views": 436,
+  "cities": 75,
   "countries": 18
  },
  "points": [
@@ -169,20 +169,20 @@
    "views": 4
   },
   {
-   "city": "Dublin",
-   "country": "Ireland",
-   "cc": "IE",
-   "lat": 53.333,
-   "lon": -6.249,
-   "users": 3,
-   "views": 3
-  },
-  {
    "city": "Los Angeles",
    "country": "United States",
    "cc": "US",
    "lat": 34.052,
    "lon": -118.244,
+   "users": 4,
+   "views": 4
+  },
+  {
+   "city": "Dublin",
+   "country": "Ireland",
+   "cc": "IE",
+   "lat": 53.333,
+   "lon": -6.249,
    "users": 3,
    "views": 3
   },
@@ -592,6 +592,15 @@
    "views": 1
   },
   {
+   "city": "St Albans",
+   "country": "United Kingdom",
+   "cc": "GB",
+   "lat": 51.75,
+   "lon": -0.333,
+   "users": 1,
+   "views": 1
+  },
+  {
    "city": "Stanford",
    "country": "United States",
    "cc": "US",
@@ -728,8 +737,8 @@
   {
    "cc": "US",
    "country": "United States",
-   "users": 62,
-   "views": 77
+   "users": 63,
+   "views": 78
   },
   {
    "cc": "CN",
@@ -746,8 +755,8 @@
   {
    "cc": "GB",
    "country": "United Kingdom",
-   "users": 35,
-   "views": 94
+   "users": 36,
+   "views": 95
   },
   {
    "cc": "JP",
