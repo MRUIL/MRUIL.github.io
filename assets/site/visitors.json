@@ -1,7 +1,7 @@
 {
  "source": "Google Analytics 4 (city-level aggregates)",
  "since": "2026-09-19",
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "home": {
   "city": "London",
   "country": "United Kingdom",
@@ -10,9 +10,9 @@
  },
  "totals": {
   "users": 316,
-  "views": 438,
-  "cities": 76,
-  "countries": 18
+  "views": 440,
+  "cities": 77,
+  "countries": 19
  },
  "points": [
   {
@@ -318,6 +318,15 @@
    "cc": "GB",
    "lat": 51.578,
    "lon": -0.332,
+   "users": 1,
+   "views": 2
+  },
+  {
+   "city": "Podgorica",
+   "country": "Montenegro",
+   "cc": "ME",
+   "lat": 42.441,
+   "lon": 19.263,
    "users": 1,
    "views": 2
   },
@@ -832,6 +841,12 @@
    "country": "Spain",
    "users": 1,
    "views": 1
+  },
+  {
+   "cc": "ME",
+   "country": "Montenegro",
+   "users": 1,
+   "views": 2
   },
   {
    "cc": "PK",
