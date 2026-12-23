@@ -9,9 +9,9 @@
   "lon": -0.1278
  },
  "totals": {
-  "users": 316,
-  "views": 440,
-  "cities": 77,
+  "users": 318,
+  "views": 442,
+  "cities": 78,
   "countries": 19
  },
  "points": [
@@ -133,6 +133,15 @@
    "views": 6
   },
   {
+   "city": "Guangzhou",
+   "country": "China",
+   "cc": "CN",
+   "lat": 23.117,
+   "lon": 113.25,
+   "users": 5,
+   "views": 5
+  },
+  {
    "city": "Richmond",
    "country": "United States",
    "cc": "US",
@@ -156,15 +165,6 @@
    "cc": "NL",
    "lat": 52.374,
    "lon": 4.89,
-   "users": 4,
-   "views": 4
-  },
-  {
-   "city": "Guangzhou",
-   "country": "China",
-   "cc": "CN",
-   "lat": 23.117,
-   "lon": 113.25,
    "users": 4,
    "views": 4
   },
@@ -399,6 +399,15 @@
    "cc": "DE",
    "lat": 49.45,
    "lon": 8.675,
+   "users": 1,
+   "views": 1
+  },
+  {
+   "city": "Elk Grove Village",
+   "country": "United States",
+   "cc": "US",
+   "lat": 42.004,
+   "lon": -87.97,
    "users": 1,
    "views": 1
   },
@@ -755,14 +764,14 @@
   {
    "cc": "US",
    "country": "United States",
-   "users": 64,
-   "views": 80
+   "users": 65,
+   "views": 81
   },
   {
    "cc": "CN",
    "country": "China",
-   "users": 37,
-   "views": 44
+   "users": 38,
+   "views": 45
   },
   {
    "cc": "DE",
