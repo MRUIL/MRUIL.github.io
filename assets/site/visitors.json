@@ -9,9 +9,9 @@
   "lon": -0.1278
  },
  "totals": {
-  "users": 319,
-  "views": 443,
-  "cities": 78,
+  "users": 320,
+  "views": 444,
+  "cities": 80,
   "countries": 19
  },
  "points": [
@@ -691,6 +691,15 @@
    "views": 1
   },
   {
+   "city": "Wolverhampton",
+   "country": "United Kingdom",
+   "cc": "GB",
+   "lat": 52.585,
+   "lon": -2.123,
+   "users": 1,
+   "views": 1
+  },
+  {
    "city": "Wyndham",
    "country": "United States",
    "cc": "US",
@@ -745,6 +754,15 @@
    "views": 0
   },
   {
+   "city": "Norwich",
+   "country": "United Kingdom",
+   "cc": "GB",
+   "lat": 52.628,
+   "lon": 1.298,
+   "users": 1,
+   "views": 0
+  },
+  {
    "city": "Xiamen",
    "country": "China",
    "cc": "CN",
@@ -774,16 +792,16 @@
    "views": 45
   },
   {
+   "cc": "GB",
+   "country": "United Kingdom",
+   "users": 37,
+   "views": 96
+  },
+  {
    "cc": "DE",
    "country": "Germany",
    "users": 36,
    "views": 45
-  },
-  {
-   "cc": "GB",
-   "country": "United Kingdom",
-   "users": 36,
-   "views": 95
   },
   {
    "cc": "JP",
