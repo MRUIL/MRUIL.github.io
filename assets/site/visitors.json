@@ -1,7 +1,7 @@
 {
  "source": "Google Analytics 4 (city-level aggregates)",
  "since": "2026-09-19",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "home": {
   "city": "London",
   "country": "United Kingdom",
@@ -9,8 +9,8 @@
   "lon": -0.1278
  },
  "totals": {
-  "users": 318,
-  "views": 442,
+  "users": 319,
+  "views": 443,
   "cities": 78,
   "countries": 19
  },
@@ -178,6 +178,15 @@
    "views": 4
   },
   {
+   "city": "Columbus",
+   "country": "United States",
+   "cc": "US",
+   "lat": 39.961,
+   "lon": -82.999,
+   "users": 3,
+   "views": 3
+  },
+  {
    "city": "Dublin",
    "country": "Ireland",
    "cc": "IE",
@@ -210,15 +219,6 @@
    "cc": "US",
    "lat": 39.044,
    "lon": -77.487,
-   "users": 2,
-   "views": 2
-  },
-  {
-   "city": "Columbus",
-   "country": "United States",
-   "cc": "US",
-   "lat": 39.961,
-   "lon": -82.999,
    "users": 2,
    "views": 2
   },
@@ -764,8 +764,8 @@
   {
    "cc": "US",
    "country": "United States",
-   "users": 65,
-   "views": 81
+   "users": 66,
+   "views": 82
   },
   {
    "cc": "CN",
