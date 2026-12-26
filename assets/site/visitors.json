@@ -9,8 +9,8 @@
   "lon": -0.1278
  },
  "totals": {
-  "users": 321,
-  "views": 445,
+  "users": 322,
+  "views": 446,
   "cities": 80,
   "countries": 19
  },
@@ -21,8 +21,8 @@
    "cc": "SG",
    "lat": 1.29,
    "lon": 103.85,
-   "users": 124,
-   "views": 124
+   "users": 125,
+   "views": 125
   },
   {
    "city": "London",
@@ -776,8 +776,8 @@
   {
    "cc": "SG",
    "country": "Singapore",
-   "users": 124,
-   "views": 124
+   "users": 125,
+   "views": 125
   },
   {
    "cc": "US",
