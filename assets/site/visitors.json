@@ -1,7 +1,7 @@
 {
  "source": "Google Analytics 4 (city-level aggregates)",
  "since": "2026-09-19",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "home": {
   "city": "London",
   "country": "United Kingdom",
@@ -9,8 +9,8 @@
   "lon": -0.1278
  },
  "totals": {
-  "users": 320,
-  "views": 444,
+  "users": 321,
+  "views": 445,
   "cities": 80,
   "countries": 19
  },
@@ -21,8 +21,8 @@
    "cc": "SG",
    "lat": 1.29,
    "lon": 103.85,
-   "users": 123,
-   "views": 123
+   "users": 124,
+   "views": 124
   },
   {
    "city": "London",
@@ -776,8 +776,8 @@
   {
    "cc": "SG",
    "country": "Singapore",
-   "users": 123,
-   "views": 123
+   "users": 124,
+   "views": 124
   },
   {
    "cc": "US",
