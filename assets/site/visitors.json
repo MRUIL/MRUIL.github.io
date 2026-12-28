@@ -9,10 +9,10 @@
   "lon": -0.1278
  },
  "totals": {
-  "users": 322,
-  "views": 446,
-  "cities": 80,
-  "countries": 19
+  "users": 325,
+  "views": 449,
+  "cities": 81,
+  "countries": 20
  },
  "points": [
   {
@@ -30,8 +30,8 @@
    "cc": "GB",
    "lat": 51.509,
    "lon": -0.126,
-   "users": 25,
-   "views": 79
+   "users": 26,
+   "views": 80
   },
   {
    "city": "Council Bluffs",
@@ -142,6 +142,15 @@
    "views": 5
   },
   {
+   "city": "Los Angeles",
+   "country": "United States",
+   "cc": "US",
+   "lat": 34.052,
+   "lon": -118.244,
+   "users": 5,
+   "views": 5
+  },
+  {
    "city": "Richmond",
    "country": "United States",
    "cc": "US",
@@ -165,15 +174,6 @@
    "cc": "NL",
    "lat": 52.374,
    "lon": 4.89,
-   "users": 4,
-   "views": 4
-  },
-  {
-   "city": "Los Angeles",
-   "country": "United States",
-   "cc": "US",
-   "lat": 34.052,
-   "lon": -118.244,
    "users": 4,
    "views": 4
   },
@@ -673,6 +673,15 @@
    "views": 1
   },
   {
+   "city": "Vijayawada",
+   "country": "India",
+   "cc": "IN",
+   "lat": 16.507,
+   "lon": 80.647,
+   "users": 1,
+   "views": 1
+  },
+  {
    "city": "West Lafayette",
    "country": "United States",
    "cc": "US",
@@ -782,8 +791,8 @@
   {
    "cc": "US",
    "country": "United States",
-   "users": 66,
-   "views": 82
+   "users": 67,
+   "views": 83
   },
   {
    "cc": "CN",
@@ -794,8 +803,8 @@
   {
    "cc": "GB",
    "country": "United Kingdom",
-   "users": 37,
-   "views": 96
+   "users": 38,
+   "views": 97
   },
   {
    "cc": "DE",
@@ -866,6 +875,12 @@
   {
    "cc": "ES",
    "country": "Spain",
+   "users": 1,
+   "views": 1
+  },
+  {
+   "cc": "IN",
+   "country": "India",
    "users": 1,
    "views": 1
   },
