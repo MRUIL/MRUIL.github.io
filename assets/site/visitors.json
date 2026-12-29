@@ -9,8 +9,8 @@
   "lon": -0.1278
  },
  "totals": {
-  "users": 325,
-  "views": 449,
+  "users": 327,
+  "views": 451,
   "cities": 81,
   "countries": 20
  },
@@ -21,8 +21,8 @@
    "cc": "SG",
    "lat": 1.29,
    "lon": 103.85,
-   "users": 125,
-   "views": 125
+   "users": 126,
+   "views": 126
   },
   {
    "city": "London",
@@ -48,8 +48,8 @@
    "cc": "CN",
    "lat": 39.907,
    "lon": 116.397,
-   "users": 14,
-   "views": 17
+   "users": 15,
+   "views": 18
   },
   {
    "city": "Munich",
@@ -785,8 +785,8 @@
   {
    "cc": "SG",
    "country": "Singapore",
-   "users": 125,
-   "views": 125
+   "users": 126,
+   "views": 126
   },
   {
    "cc": "US",
@@ -797,8 +797,8 @@
   {
    "cc": "CN",
    "country": "China",
-   "users": 38,
-   "views": 45
+   "users": 39,
+   "views": 46
   },
   {
    "cc": "GB",
