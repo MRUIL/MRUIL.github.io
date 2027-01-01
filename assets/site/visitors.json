@@ -9,8 +9,8 @@
   "lon": -0.1278
  },
  "totals": {
-  "users": 328,
-  "views": 455,
+  "users": 329,
+  "views": 456,
   "cities": 81,
   "countries": 20
  },
@@ -178,6 +178,15 @@
    "views": 4
   },
   {
+   "city": "",
+   "country": "Taiwan",
+   "cc": "TW",
+   "lat": 25.053,
+   "lon": 121.526,
+   "users": 3,
+   "views": 4
+  },
+  {
    "city": "Columbus",
    "country": "United States",
    "cc": "US",
@@ -193,15 +202,6 @@
    "lat": 53.333,
    "lon": -6.249,
    "users": 3,
-   "views": 3
-  },
-  {
-   "city": "",
-   "country": "Taiwan",
-   "cc": "TW",
-   "lat": 25.053,
-   "lon": 121.526,
-   "users": 2,
    "views": 3
   },
   {
@@ -837,6 +837,12 @@
    "views": 3
   },
   {
+   "cc": "TW",
+   "country": "Taiwan",
+   "users": 3,
+   "views": 4
+  },
+  {
    "cc": "FR",
    "country": "France",
    "users": 2,
@@ -847,12 +853,6 @@
    "country": "Italy",
    "users": 2,
    "views": 2
-  },
-  {
-   "cc": "TW",
-   "country": "Taiwan",
-   "users": 2,
-   "views": 3
   },
   {
    "cc": "AU",
